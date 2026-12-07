@@ -4,7 +4,7 @@ Static GitHub Pages site for the 48-hour accessibility/mobile audit offer.
 
 ## Publish
 
-Published from the `main` branch with GitHub Pages. The request CTA opens a pre-filled issue in the same repository.
+Published at https://cc36d.github.io/micro-audit/ from the `main` branch with GitHub Pages. The request CTA opens a pre-filled issue in the same repository.
 
 ## Sample
 
