@@ -1,0 +1,43 @@
+name: Audit request
+description: Request a 48-hour Micro Audit for one public page.
+title: "[Audit request] "
+labels: ["audit-request"]
+body:
+  - type: input
+    id: page-url
+    attributes:
+      label: Public page URL
+      description: One page you own or are authorized to test.
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Authorization
+      options:
+        - label: I own this page or have permission to have it audited.
+          required: true
+  - type: dropdown
+    id: focus
+    attributes:
+      label: Main focus
+      options:
+        - Accessibility
+        - Mobile layout
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What should the report help you decide or fix?
+      placeholder: We are preparing for launch and want to fix the highest-impact accessibility issues first.
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      placeholder: 2026-12-10
