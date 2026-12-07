@@ -1,0 +1,171 @@
+{
+  "url": "https://lateralus.dev/",
+  "name": "Lateralus",
+  "generatedAt": "2026-12-07T10:37:00.750Z",
+  "reports": [
+    {
+      "label": "Desktop · 1440px",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "loadMs": 2192,
+      "screenshot": "desktop.png",
+      "metrics": {
+        "title": "|> Lateralus — The Pipeline Language",
+        "lang": "en",
+        "hasViewport": true,
+        "hasLang": true,
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false,
+        "resourceCount": 11,
+        "transferBytes": 162063,
+        "domContentLoadedMs": 679
+      },
+      "issues": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "selector": ".cm",
+          "summary": "Fix any of the following:   Element has insufficient color contrast of 2.88 (foreground color: #555577, background color: #0a0014, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "selector": ".feat:nth-child(1) > .feat-header > h3",
+          "summary": "Fix any of the following:   Heading order invalid"
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "selector": ".hero-sub:nth-child(4) > a[href$=\"blog/\"]",
+          "summary": "Fix any of the following:   The link has insufficient color contrast of 1.45:1 with the surrounding text. (Minimum contrast is 3:1, link text: #00ccff, surrounding text: #9999bb)   The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "selector": ".gs-card-body > p > a[href$=\"blog/\"]",
+          "summary": "Fix any of the following:   The link has insufficient color contrast of 1.45:1 with the surrounding text. (Minimum contrast is 3:1, link text: #00ccff, surrounding text: #9999bb)   The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "selector": ".skip-link",
+          "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "selector": ".floater:nth-child(2)",
+          "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "selector": ".floater:nth-child(3)",
+          "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+        }
+      ],
+      "a11yScore": 86,
+      "layoutScore": 90,
+      "violationCount": 4
+    },
+    {
+      "label": "Mobile · 375px",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "loadMs": 2156,
+      "screenshot": "mobile.png",
+      "metrics": {
+        "title": "|> Lateralus — The Pipeline Language",
+        "lang": "en",
+        "hasViewport": true,
+        "hasLang": true,
+        "scrollWidth": 488,
+        "innerWidth": 488,
+        "horizontalOverflow": false,
+        "resourceCount": 11,
+        "transferBytes": 162063,
+        "domContentLoadedMs": 639
+      },
+      "issues": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "selector": ".cm",
+          "summary": "Fix any of the following:   Element has insufficient color contrast of 2.88 (foreground color: #555577, background color: #0a0014, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "selector": ".feat:nth-child(1) > .feat-header > h3",
+          "summary": "Fix any of the following:   Heading order invalid"
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "selector": ".hero-sub:nth-child(4) > a[href$=\"blog/\"]",
+          "summary": "Fix any of the following:   The link has insufficient color contrast of 1.45:1 with the surrounding text. (Minimum contrast is 3:1, link text: #00ccff, surrounding text: #9999bb)   The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "selector": ".gs-card-body > p > a[href$=\"blog/\"]",
+          "summary": "Fix any of the following:   The link has insufficient color contrast of 1.45:1 with the surrounding text. (Minimum contrast is 3:1, link text: #00ccff, surrounding text: #9999bb)   The link has no styling (such as underline) to distinguish it from the surrounding text"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "selector": ".skip-link",
+          "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "selector": ".floater:nth-child(2)",
+          "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "selector": ".floater:nth-child(3)",
+          "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "selector": ".code-body",
+          "summary": "Fix any of the following:   Element should have focusable content   Element should be focusable"
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "help": "Scrollable region must have keyboard access",
+          "selector": ".window-body",
+          "summary": "Fix any of the following:   Element should have focusable content   Element should be focusable"
+        }
+      ],
+      "a11yScore": 81,
+      "layoutScore": 90,
+      "violationCount": 5
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>https://lateralus.dev/ · Micro Audit</title>
+  <style>
+    :root { color-scheme: light; --ink:#18222d; --muted:#627282; --line:#dbe3ea; --paper:#fff; --wash:#f3f6f8; --accent:#1d6d73; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--wash); }
+    main { max-width:1180px; margin:0 auto; padding:40px 24px 64px; }
+    header { display:flex; justify-content:space-between; gap:24px; align-items:flex-end; margin-bottom:28px; }
+    h1,h2,h3,p { margin:0; }
+    h1 { font-size:30px; letter-spacing:0; }
+    h2 { font-size:21px; letter-spacing:0; }
+    h3 { font-size:16px; margin:24px 0 10px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; font-size:12px; font-weight:700; letter-spacing:0; }
+    .muted, small { color:var(--muted); }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:24px; margin:18px 0; }
+    .card-head { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; }
+    .score { width:82px; min-width:82px; border-radius:8px; padding:10px; text-align:center; font-size:28px; font-weight:800; }
+    .score small { display:block; font-size:11px; font-weight:700; text-transform:uppercase; }
+    .good { background:#dff3e8; color:#17623b; } .warn { background:#fff0c7; color:#765600; } .bad { background:#ffe1df; color:#8b2520; }
+    .metrics { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+    .metrics span { background:var(--wash); border-radius:4px; padding:5px 9px; font-size:13px; }
+    .shot { display:block; width:100%; max-height:520px; object-fit:cover; object-position:top; border:1px solid var(--line); border-radius:6px; margin-top:20px; }
+    .table-wrap { overflow:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th,td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { color:var(--muted); font-size:12px; text-transform:uppercase; }
+    code { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; }
+    .impact { font-size:11px; font-weight:700; text-transform:uppercase; }
+    .critical { color:#a51d18; } .serious { color:#a74d00; } .moderate { color:#6f5a00; } .minor { color:#536574; }
+    .foot { margin-top:20px; color:var(--muted); font-size:12px; }
+    @media (max-width:640px) { main { padding:24px 14px 40px; } header { display:block; } .card { padding:16px; } .card-head { align-items:flex-start; } .score { width:66px; min-width:66px; font-size:22px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="eyebrow">Micro Audit</p><h1>https://lateralus.dev/</h1></div>
+    <p class="muted">Generated 2026-12-07T10:37:00.750Z<br />Source data: <code>audit.json</code></p>
+  </header>
+  
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Desktop · 1440px</p>
+          <h2>|&gt; Lateralus — The Pipeline Language</h2>
+        </div>
+        <div class="score warn">
+          86<small>A11y</small>
+        </div>
+      </div>
+      <div class="metrics">
+        <span>2192 ms load</span>
+        <span>158 KB transferred</span>
+        <span>No viewport overflow</span>
+      </div>
+      <img class="shot" src="./desktop.png" alt="Desktop · 1440px screenshot" />
+      <h3>Top automated findings</h3>
+      
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Impact</th><th>Rule</th><th>Selector</th><th>What to fix</th></tr></thead>
+            <tbody>
+              
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>color-contrast</code></td>
+                  <td><code>.cm</code></td>
+                  <td>Elements must meet minimum color contrast ratio thresholds</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>heading-order</code></td>
+                  <td><code>.feat:nth-child(1) &gt; .feat-header &gt; h3</code></td>
+                  <td>Heading levels should only increase by one</td>
+                </tr>
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>link-in-text-block</code></td>
+                  <td><code>.hero-sub:nth-child(4) &gt; a[href$=&quot;blog/&quot;]</code></td>
+                  <td>Links must be distinguishable without relying on color</td>
+                </tr>
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>link-in-text-block</code></td>
+                  <td><code>.gs-card-body &gt; p &gt; a[href$=&quot;blog/&quot;]</code></td>
+                  <td>Links must be distinguishable without relying on color</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>region</code></td>
+                  <td><code>.skip-link</code></td>
+                  <td>All page content should be contained by landmarks</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>region</code></td>
+                  <td><code>.floater:nth-child(2)</code></td>
+                  <td>All page content should be contained by landmarks</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>region</code></td>
+                  <td><code>.floater:nth-child(3)</code></td>
+                  <td>All page content should be contained by landmarks</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">Mobile · 375px</p>
+          <h2>|&gt; Lateralus — The Pipeline Language</h2>
+        </div>
+        <div class="score warn">
+          81<small>A11y</small>
+        </div>
+      </div>
+      <div class="metrics">
+        <span>2156 ms load</span>
+        <span>158 KB transferred</span>
+        <span>No viewport overflow</span>
+      </div>
+      <img class="shot" src="./mobile.png" alt="Mobile · 375px screenshot" />
+      <h3>Top automated findings</h3>
+      
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Impact</th><th>Rule</th><th>Selector</th><th>What to fix</th></tr></thead>
+            <tbody>
+              
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>color-contrast</code></td>
+                  <td><code>.cm</code></td>
+                  <td>Elements must meet minimum color contrast ratio thresholds</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>heading-order</code></td>
+                  <td><code>.feat:nth-child(1) &gt; .feat-header &gt; h3</code></td>
+                  <td>Heading levels should only increase by one</td>
+                </tr>
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>link-in-text-block</code></td>
+                  <td><code>.hero-sub:nth-child(4) &gt; a[href$=&quot;blog/&quot;]</code></td>
+                  <td>Links must be distinguishable without relying on color</td>
+                </tr>
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>link-in-text-block</code></td>
+                  <td><code>.gs-card-body &gt; p &gt; a[href$=&quot;blog/&quot;]</code></td>
+                  <td>Links must be distinguishable without relying on color</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>region</code></td>
+                  <td><code>.skip-link</code></td>
+                  <td>All page content should be contained by landmarks</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>region</code></td>
+                  <td><code>.floater:nth-child(2)</code></td>
+                  <td>All page content should be contained by landmarks</td>
+                </tr>
+                <tr>
+                  <td><span class="impact moderate">moderate</span></td>
+                  <td><code>region</code></td>
+                  <td><code>.floater:nth-child(3)</code></td>
+                  <td>All page content should be contained by landmarks</td>
+                </tr>
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>scrollable-region-focusable</code></td>
+                  <td><code>.code-body</code></td>
+                  <td>Scrollable region must have keyboard access</td>
+                </tr>
+                <tr>
+                  <td><span class="impact serious">serious</span></td>
+                  <td><code>scrollable-region-focusable</code></td>
+                  <td><code>.window-body</code></td>
+                  <td>Scrollable region must have keyboard access</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+    </section>
+  <p class="foot">Automated checks are a first-pass screen, not a substitute for manual keyboard, screen-reader, or user testing. No page content was submitted to an external AI service.</p>
+</main>
+</body>
+</html>
