@@ -1,43 +1,43 @@
-name: Audit request
-description: Request a 48-hour Micro Audit for one public page.
-title: "[Audit request] "
+name: 网站修复需求
+description: 提交一个公开页面的 48 小时 Micro Audit 需求。
+title: "[网站修复需求] "
 labels: ["audit-request"]
 body:
   - type: input
     id: page-url
     attributes:
-      label: Public page URL
-      description: One page you own or are authorized to test.
+      label: 公开页面地址
+      description: 一个你有权测试的公开 URL。
       placeholder: https://example.com/
     validations:
       required: true
   - type: checkboxes
     id: authorization
     attributes:
-      label: Authorization
+      label: 授权确认
       options:
-        - label: I own this page or have permission to have it audited.
+        - label: 我拥有该页面，或已获得测试授权。
           required: true
   - type: dropdown
     id: focus
     attributes:
-      label: Main focus
+      label: 主要关注
       options:
-        - Accessibility
-        - Mobile layout
-        - Both
+        - 可访问性
+        - 移动端布局
+        - 两者都要
     validations:
       required: true
   - type: textarea
     id: context
     attributes:
-      label: Context
-      description: What should the report help you decide or fix?
-      placeholder: We are preparing for launch and want to fix the highest-impact accessibility issues first.
+      label: 需求说明
+      description: 你希望报告帮助你判断或修复什么？
+      placeholder: 我们准备上线，想先修复影响最大的移动端和可访问性问题。
     validations:
       required: true
   - type: input
     id: deadline
     attributes:
-      label: Needed by
+      label: 期望完成时间
       placeholder: 2026-12-10

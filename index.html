@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Micro Audit - Accessibility and mobile QA</title>
-  <meta name="description" content="A focused 48-hour accessibility and mobile audit for one public page. HTML report, JSON evidence, screenshots and a prioritized fix list." />
-  <meta property="og:title" content="Micro Audit" />
-  <meta property="og:description" content="One page. Two viewports. A fix list you can act on." />
+  <title>Micro Audit - 网站可访问性与移动端修复</title>
+  <meta name="description" content="面向国内独立开发者和小团队的网站修复服务：48 小时检查一个公开页面的移动端、可访问性、按钮和表单问题，交付报告与修复清单。" />
+  <meta property="og:title" content="Micro Audit - 48 小时网站修复" />
+  <meta property="og:description" content="一个公开页面，一次把移动端和可访问性问题找出来。" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="./sample/report-preview.png" />
   <link rel="stylesheet" href="./styles.css" />
@@ -14,86 +14,107 @@
 <body>
   <header class="site-header">
     <a class="brand" href="./">MICRO AUDIT</a>
-    <nav aria-label="Primary">
-      <a href="#sample">Sample</a>
-      <a href="#deliverables">Deliverables</a>
-      <a href="#scope">Scope</a>
+    <nav aria-label="主导航">
+      <a href="#sample">样报</a>
+      <a href="#deliverables">交付</a>
+      <a href="#payment">付款</a>
+      <a href="#scope">范围</a>
     </nav>
-    <a class="header-cta" href="https://github.com/cc36d/micro-audit/issues/new?title=Micro%20Audit%20request&body=Page%20URL%3A%0AAuthorization%3A%20I%20own%20or%20am%20authorized%20to%20test%20this%20page.%0ADeadline%3A">Request audit</a>
+    <a class="header-cta" href="#request">提交需求</a>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">48-hour accessibility and mobile QA</p>
-        <h1>Micro Audit</h1>
-        <p class="lede">One public page. Desktop and mobile. A clear report with the issues that matter, the exact selectors, and the order to fix them.</p>
+        <p class="eyebrow">48 小时网站体验修复</p>
+        <h1>网站问题修复</h1>
+        <p class="lede">一个公开页面，桌面端和移动端一起看。找出移动端错位、按钮与表单、基础可访问性问题，并给出可以直接执行的修复清单。</p>
         <div class="actions">
-          <a class="button primary" href="https://github.com/cc36d/micro-audit/issues/new?title=Micro%20Audit%20request&body=Page%20URL%3A%0AAuthorization%3A%20I%20own%20or%20am%20authorized%20to%20test%20this%20page.%0ADeadline%3A">Request a $49 audit</a>
-          <a class="button secondary" href="./sample/report.html">View sample report</a>
+          <a class="button primary" href="#request">首单 ¥399</a>
+          <a class="button secondary" href="./sample/report.html">查看真实样报</a>
         </div>
-        <p class="small">No login. No form submissions. No production changes.</p>
+        <p class="small">不需要登录后台；不修改生产环境；不保存用户数据。</p>
       </div>
       <figure class="hero-shot">
-        <img src="./sample/report-preview.png" alt="Preview of a Micro Audit accessibility report" />
-        <figcaption>Real sample: Desktop 86 / Mobile 81 automated accessibility score.</figcaption>
+        <img src="./sample/report-preview.png" alt="Micro Audit 网站审计报告预览" />
+        <figcaption>真实样例：桌面端 86 / 移动端 81 自动可访问性评分。</figcaption>
       </figure>
     </section>
 
-    <section class="proof" aria-label="Audit facts">
-      <div><strong>2</strong><span>viewports</span></div>
-      <div><strong>axe-core</strong><span>WCAG checks</span></div>
-      <div><strong>HTML + JSON</strong><span>evidence</span></div>
-      <div><strong>48h</strong><span>target delivery</span></div>
+    <section class="proof" aria-label="服务信息">
+      <div><strong>2</strong><span>个视口</span></div>
+      <div><strong>axe-core</strong><span>WCAG 检查</span></div>
+      <div><strong>HTML + JSON</strong><span>交付证据</span></div>
+      <div><strong>48h</strong><span>目标交付</span></div>
     </section>
 
     <section class="sample" id="sample">
       <div>
-        <p class="eyebrow">A real public sample</p>
-        <h2>Findings before opinions.</h2>
-        <p>The sample report shows the exact layout: scores, screenshots, issue severity, CSS selectors and a short fix order. The public sample was generated against <code>lateralus.dev</code> on 2026-12-07.</p>
+        <p class="eyebrow">先看真实样报</p>
+        <h2>先给发现，再谈修改。</h2>
+        <p>样报会列出每个问题的严重程度、页面选择器、桌面和移动端截图，以及建议的修复顺序。下面的样例来自 2026-12-07 对 <code>lateralus.dev</code> 的公开审计。</p>
       </div>
       <div class="sample-points">
-        <p><strong>Desktop:</strong> code contrast, link distinction, heading order, landmarks.</p>
-        <p><strong>Mobile:</strong> the same findings plus keyboard access to scrollable code regions.</p>
-        <a href="./sample/report.html">Open the full sample report</a>
+        <p><strong>桌面端：</strong>代码区域对比度、正文链接识别度、标题层级、页面 landmark。</p>
+        <p><strong>移动端：</strong>除上述问题外，还发现可滚动代码区域无法用键盘聚焦。</p>
+        <a href="./sample/report.html">打开完整样报</a>
       </div>
     </section>
 
     <section class="deliverables" id="deliverables">
-      <p class="eyebrow">What you receive</p>
-      <h2>A small package, not a vague PDF.</h2>
+      <p class="eyebrow">你会拿到什么</p>
+      <h2>不是一份空泛的 PDF，而是能直接行动的交付包。</h2>
       <div class="deliverable-grid">
-        <article><span>01</span><h3>Client report</h3><p>One HTML report that opens offline and can be shared with a maintainer or client.</p></article>
-        <article><span>02</span><h3>Machine evidence</h3><p>JSON output with viewport metrics, axe rule IDs, impact levels and selectors.</p></article>
-        <article><span>03</span><h3>Visual proof</h3><p>Desktop and mobile screenshots captured at fixed viewport sizes.</p></article>
-        <article><span>04</span><h3>Fix order</h3><p>A short priority list: what blocks users, what is easy to fix, and what can wait.</p></article>
+        <article><span>01</span><h3>中文报告</h3><p>一个可离线打开的 HTML 报告，可以直接发给开发者或客户。</p></article>
+        <article><span>02</span><h3>机器证据</h3><p>JSON 数据，包含视口指标、axe 规则 ID、影响级别和页面选择器。</p></article>
+        <article><span>03</span><h3>视觉证据</h3><p>固定桌面和移动视口截图，方便确认页面实际状态。</p></article>
+        <article><span>04</span><h3>修复顺序</h3><p>优先处理影响用户的问题，再处理容易修复和可以延后的问题。</p></article>
+      </div>
+    </section>
+
+    <section class="payment" id="payment">
+      <div>
+        <p class="eyebrow">人民币报价</p>
+        <h2>先确认范围，再付款。</h2>
+        <p>首单体验价 <strong>¥399/页</strong>；常规价 <strong>¥699/页</strong>。付款前先通过需求入口确认页面地址、问题范围和交付时间。</p>
+        <ul class="payment-list">
+          <li>支持支付宝收款</li>
+          <li>一个公开页面，交付周期目标 48 小时</li>
+          <li>不含登录后台、用户数据和生产环境修改</li>
+          <li>第一单暂不提供发票</li>
+        </ul>
+      </div>
+      <div class="pay-box">
+        <p class="pay-label">支付宝收款码</p>
+        <img src="./payment/alipay.png" alt="支付宝收款码" />
+        <p class="small">请先确认需求范围，再扫码付款。</p>
       </div>
     </section>
 
     <section class="scope" id="scope">
       <div>
-        <p class="eyebrow">Scope and boundaries</p>
-        <h2>Useful fast, honest about limits.</h2>
+        <p class="eyebrow">服务边界</p>
+        <h2>有用，快速，也把边界说清楚。</h2>
       </div>
       <div class="scope-list">
-        <p><strong>Included:</strong> one authorized public URL, one desktop viewport, one mobile viewport, automated WCAG checks, overflow detection, screenshots and a prioritized report.</p>
-        <p><strong>Not included:</strong> authenticated areas, form submission, screen-reader certification, user research, or production code changes.</p>
-        <p><strong>Output:</strong> automated first-pass QA. It complements manual keyboard and assistive-technology testing; it does not replace them.</p>
+        <p><strong>包含：</strong>一个你有权测试的公开 URL、桌面与移动两个视口、自动 WCAG 检查、横向溢出检测、截图和优先级报告。</p>
+        <p><strong>不包含：</strong>登录后的页面、提交表单、完整的人工屏幕阅读器认证、用户研究，以及未经确认的生产代码改动。</p>
+        <p><strong>说明：</strong>这是自动化的第一轮 QA，不替代完整的人工键盘和辅助技术测试。</p>
       </div>
     </section>
 
-    <section class="request">
-      <p class="eyebrow">Need a second pair of eyes?</p>
-      <h2>Send one public page.</h2>
-      <p>Open a request with the URL and a confirmation that you own or are authorized to test it. I will confirm scope before any work starts.</p>
-      <a class="button primary" href="https://github.com/cc36d/micro-audit/issues/new?title=Micro%20Audit%20request&body=Page%20URL%3A%0AAuthorization%3A%20I%20own%20or%20am%20authorized%20to%20test%20this%20page.%0ADeadline%3A">Open a request</a>
+    <section class="request" id="request">
+      <p class="eyebrow">需要先看一个页面？</p>
+      <h2>提交页面链接。</h2>
+      <p>请提供页面地址，并确认你有权测试它。我会先确认范围，再告诉你是否适合做、需要多久以及付款方式。</p>
+      <a class="button primary" href="https://github.com/cc36d/micro-audit/issues/new?template=audit-request.yml">提交页面需求</a>
+      <p class="small">当前先通过需求表收集信息；确认范围后再使用支付宝付款。</p>
     </section>
   </main>
 
   <footer>
     <span>Micro Audit</span>
-    <span>Automated first-pass accessibility and mobile QA.</span>
+    <span>面向国内独立开发者和小团队 · 48 小时网站体验修复</span>
   </footer>
 </body>
 </html>

@@ -2,6 +2,10 @@
 
 Static GitHub Pages site for the 48-hour accessibility/mobile audit offer.
 
+- `/` — Chinese domestic version, RMB pricing, Alipay QR
+- `/index-en.html` — English version
+- `/payment/alipay.png` — Alipay collection QR used on the Chinese page
+
 ## Publish
 
 Published at https://cc36d.github.io/micro-audit/ from the `main` branch with GitHub Pages. The request CTA opens a pre-filled issue in the same repository.

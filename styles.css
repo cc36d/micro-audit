@@ -216,6 +216,30 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size
 .request p:not(.eyebrow) { max-width: 620px; margin-left: auto; margin-right: auto; }
 .request .button { margin-top: 26px; }
 
+.payment {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 76px 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 64px;
+  align-items: center;
+  background: var(--wash);
+}
+.payment h2 { max-width: 520px; }
+.payment p:not(.eyebrow) { margin-top: 16px; color: #40515f; }
+.payment-list { margin: 20px 0 0; padding-left: 20px; color: #40515f; }
+.payment-list li + li { margin-top: 6px; }
+.pay-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 18px;
+  text-align: center;
+}
+.pay-box img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: contain; }
+.pay-label { color: var(--ink) !important; font-weight: 800; }
+
 footer {
   max-width: 1180px;
   margin: 0 auto;
@@ -229,7 +253,7 @@ footer {
 }
 
 @media (max-width: 900px) {
-  .hero, .sample, .scope { grid-template-columns: 1fr; gap: 36px; }
+  .hero, .sample, .scope, .payment { grid-template-columns: 1fr; gap: 36px; }
   .hero { padding-top: 48px; }
   h1 { font-size: 52px; }
   .deliverable-grid { grid-template-columns: repeat(2, 1fr); }
@@ -239,7 +263,7 @@ footer {
   .site-header { gap: 12px; padding: 0 14px; }
   nav { display: none; }
   .header-cta { margin-left: auto; }
-  .hero, .sample, .deliverables, .scope, .request { padding-left: 14px; padding-right: 14px; }
+  .hero, .sample, .deliverables, .payment, .scope, .request { padding-left: 14px; padding-right: 14px; }
   .hero { padding-top: 38px; padding-bottom: 42px; }
   h1 { font-size: 46px; }
   h2 { font-size: 30px; }
@@ -250,6 +274,7 @@ footer {
   .proof div:nth-child(2) { border-right: 0; }
   .proof div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
   .deliverable-grid { grid-template-columns: 1fr; }
+  .pay-box { max-width: 260px; margin: 0 auto; }
   .scope { padding-top: 54px; padding-bottom: 54px; }
   footer { display: block; padding-left: 14px; padding-right: 14px; }
   footer span { display: block; margin-top: 6px; }
