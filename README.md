@@ -4,7 +4,8 @@ Static GitHub Pages site for the 48-hour accessibility/mobile audit offer.
 
 - `/` — Chinese domestic version, RMB pricing, Alipay QR
 - `/index-en.html` — English version
-- `/payment/alipay.png` — Alipay collection QR used on the Chinese page
+- `/payment/alipay.png` — Alipay collection QR
+- `/payment/wechat.png` — WeChat Pay collection QR
 
 ## Publish
 
