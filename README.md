@@ -6,6 +6,7 @@ Static GitHub Pages site for the 48-hour accessibility/mobile audit offer.
 - `/index-en.html` — English version
 - `/payment/alipay.png` — Alipay collection QR
 - `/payment/wechat.png` — WeChat Pay collection QR
+- `/contact/wechat.png` — WeChat contact QR
 
 ## Publish
 
